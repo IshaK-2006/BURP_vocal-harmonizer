@@ -1,0 +1,6 @@
+numpy
+sounddevice
+soundfile
+pedalboard
+pyserial
+matplotlib
